@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Gopika! 👋
 
-<!--
-**Gopika-codes5/Gopika-codes5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### ✦ A Mind Full of Ideas, A Journey Written in Code.
 
-Here are some ideas to get you started:
+🎓 B.Tech | Artificial Intelligence & Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Curious about technology and innovation.
+
+💻 Exploring programming, web development and data science.
+
+🧠 Turning curiosity into knowledge and ideas into reality.
+
+### ⚡ Technologies & Skills
+
+- C | Python | Java
+- HTML | CSS | JavaScript
+- SQL | DBMS
+
+### 🚀 My Journey
+
+- Learning something new every day.
+- Building projects through practical experience.
+- Improving my problem-solving skills.
+
+### ✨ My Philosophy
+
+**Think Beyond Limits. Learn Without Limits. Build With Purpose.**
+
